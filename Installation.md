@@ -1,5 +1,3 @@
-## Installation
-
 To install Contrast-Hugo-Mod as your default theme, first install this repository in the `themes/` directory:
 
     $ cd themes/

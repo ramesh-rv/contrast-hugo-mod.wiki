@@ -1,3 +1,6 @@
+Copy the below sample and edit the configuration for your blog
+
+```
 baseURL = "/"
 languageCode = 'en-us'
 title = "Enter Blog Title Here"
@@ -40,3 +43,5 @@ relativeURLs = true
 [[menu.main]]
     name = "LinkedIn"
     url = "https://www.linkedin.com/in/<your-linkedin-username>"
+
+```

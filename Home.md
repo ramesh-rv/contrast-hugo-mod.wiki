@@ -1,4 +1,4 @@
-Welcome to the contrast-hugo-mod wiki!
+__**Welcome to the contrast-hugo-mod wiki!**__
 
 1.[[Installation]]  
 
